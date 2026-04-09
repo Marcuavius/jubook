@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(ls c:/Users/marco/Desktop/jubook/*.ts c:/Users/marco/Desktop/jubook/*.tsx c:/Users/marco/Desktop/jubook/*.js)",
+      "Bash(npx expo:*)",
+      "Bash(npx expo-doctor:*)",
+      "Bash(npx tsc:*)",
+      "Bash(ls -la c:/Users/marco/Desktop/jubook/.env*)"
+    ]
+  }
+}
